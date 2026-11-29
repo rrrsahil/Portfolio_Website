@@ -31,13 +31,7 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://chat-app-demo.vercel.app",
     "github": "https://github.com/alok",
-    "tech": [
-      "Socket.IO",
-      "Node.js",
-      "React",
-      "MongoDB",
-      "JWT"
-    ],
+    "tech": ["Socket.IO", "Node.js", "React", "MongoDB", "JWT"],
     "problem": "Teams needed a lightweight, self-hosted chat solution with real-time capabilities.",
     "solution": "Implemented WebSocket connections via Socket.IO with Redis pub/sub for scalability.",
     "result": "Supports 1000+ concurrent users with < 100ms message latency.",
@@ -52,13 +46,7 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://taskapi-docs.vercel.app",
     "github": "https://github.com/alok",
-    "tech": [
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "JWT",
-      "Docker"
-    ],
+    "tech": ["Node.js", "Express", "MongoDB", "JWT", "Docker"],
     "problem": "Startups needed a scalable, secure API for project management tools.",
     "solution": "Designed microservices with Docker containerization, rate limiting, and comprehensive Swagger docs.",
     "result": "API serves 10,000+ daily requests with 99.9% uptime.",
@@ -73,13 +61,7 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://social-app-demo.vercel.app",
     "github": "https://github.com/alok",
-    "tech": [
-      "React",
-      "Node.js",
-      "MongoDB",
-      "Socket.IO",
-      "Cloudinary"
-    ],
+    "tech": ["React", "Node.js", "MongoDB", "Socket.IO", "Cloudinary"],
     "problem": "Niche communities needed a private, ad-free social network.",
     "solution": "Built a full MERN stack social platform with image uploads via Cloudinary and real-time Socket.IO notifications.",
     "result": "Onboarded 300+ beta users with an average session time of 12 minutes.",
