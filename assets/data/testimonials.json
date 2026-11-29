@@ -1,56 +1,20 @@
 [
   {
-    "name": "Rahul Kumar",
-    "company": "CEO, Panic Outfits",
+    "name": "Engineering Approach",
+    "company": "Maintainability",
     "image": "",
-    "review": "Alok built our entire e-commerce platform from scratch in MERN. The quality and speed were outstanding — highly recommend!"
+    "review": "I focus on readable code, clear component boundaries, and solutions that remain understandable as a project grows."
   },
   {
-    "name": "Priya Mehta",
-    "company": "CTO, TaskFlow",
+    "name": "Problem Solving",
+    "company": "Structured Execution",
     "image": "",
-    "review": "Our REST API now handles 10k+ requests daily without breaking a sweat. Professional, communicative, and delivered on time."
+    "review": "I break requirements into manageable tasks, validate assumptions, and work iteratively toward a practical solution."
   },
   {
-    "name": "David Garcia",
-    "company": "Product Lead, LiveSync",
+    "name": "Continuous Learning",
+    "company": "Growth Mindset",
     "image": "",
-    "review": "Alok integrated Socket.IO into our SaaS perfectly. Real-time notifications work flawlessly across thousands of users."
-  },
-  {
-    "name": "Neha Kapoor",
-    "company": "Dev Lead, FinTechX",
-    "image": "",
-    "review": "Incredible attention to code quality. Alok refactored our messy legacy API into a clean microservices architecture."
-  },
-  {
-    "name": "Sanjay Mishra",
-    "company": "CTO, Buildify",
-    "image": "",
-    "review": "Alok's React components are reusable and well-documented. He's the kind of developer who makes the whole team better."
-  },
-  {
-    "name": "Aisha Thompson",
-    "company": "PM, ConnectHub",
-    "image": "",
-    "review": "Delivered a complex real-time chat feature in just 5 days. Alok's approach to Socket.IO architecture was elegant and scalable."
-  },
-  {
-    "name": "Marco Vitale",
-    "company": "Startup Founder",
-    "image": "",
-    "review": "Hired Alok for a 3-month contract, ended up keeping him for 8. He's efficient, proactive, and genuinely cares about the product."
-  },
-  {
-    "name": "Michael T.",
-    "company": "Photophorm Innovations",
-    "image": "",
-    "review": "Alok delivered exceptional work and helped bring our product concept to life. The MERN stack application was flawless — polished UI, fast API, and clean code."
-  },
-  {
-    "name": "Ian Ahmad",
-    "company": "Meteor Visuals",
-    "image": "",
-    "review": "Highly professional and detail-oriented. Alok built our REST API with proper authentication, rate limiting, and documentation. It handles 10k+ daily requests without issues."
+    "review": "I actively build projects and explore technologies across full-stack engineering and geospatial data analysis."
   }
 ]

@@ -1509,3 +1509,12 @@ background: var(--primary);
   /* Mobile nav panel width on very small screens */
   .mobile-nav       { width: 100%; border-left: none; }
 }
+
+/* Portfolio refresh: experience and education cards */
+.experience-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:1000px;margin:0 auto}
+#experience .cs-card,#education .cs-card{background:var(--card-dark);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:28px}
+#experience .cs-card h4,#education .cs-card h4{font-size:1.1rem;margin-bottom:14px;color:var(--text-light)}
+#experience .cs-card h4 i,#education .cs-card h4 i{color:var(--accent);margin-right:10px}
+#experience .cs-card p,#education .cs-card p{line-height:1.8;color:var(--text-muted)}
+#contact .ci-val{color:var(--text-light);text-decoration:none}
+#contact .ci-val:hover{color:var(--accent)}
