@@ -1,56 +1,90 @@
+
 [
   {
-    "name": "Rahul Kumar",
-    "company": "CEO, Panic Outfits",
-    "image": "",
-    "review": "Alok built our entire e-commerce platform from scratch in MERN. The quality and speed were outstanding — highly recommend!"
+    "id": 1,
+    "title": "PixelVault – Image Hosting & CDN API",
+    "category": "web",
+    "description": "A full-stack image hosting platform built with the MERN stack that allows users to upload, compress, manage, and share images using permanent public URLs.",
+    "image": "assets/images/projects/pixel_vault.png",
+    "live": "https://pixel-vault-frontend-mpin.onrender.com",
+    "github": "https://github.com/rrrsahil/Pixel-Vault",
+    "tech": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB Atlas",
+      "JWT",
+      "Sharp",
+      "Multer",
+      "Render"
+    ],
+    "problem": "Developers and content creators often need a simple way to host images and generate permanent URLs for websites, emails, and projects without relying on heavy external services.",
+    "solution": "Built a scalable MERN stack image hosting platform with JWT authentication, automatic image compression using Sharp, duplicate image detection via hashing, infinite scrolling gallery, and RESTful APIs.",
+    "result": "Reduced storage usage by up to 70% through automatic WebP compression while providing instant image URLs and a responsive gallery for managing uploaded images.",
+    "featured": true,
+    "date": "2026-03"
   },
   {
-    "name": "Priya Mehta",
-    "company": "CTO, TaskFlow",
-    "image": "",
-    "review": "Our REST API now handles 10k+ requests daily without breaking a sweat. Professional, communicative, and delivered on time."
+    "id": 3,
+    "title": "Real-Time Chat App",
+    "category": "web",
+    "description": "A real-time messaging application with Socket.IO, featuring private rooms, notifications, and online presence indicators.",
+    "image": "assets/images/projects/panic.jpg",
+    "live": "https://chat-app-demo.vercel.app",
+    "github": "https://github.com/alok",
+    "tech": [
+      "Socket.IO",
+      "Node.js",
+      "React",
+      "MongoDB",
+      "JWT"
+    ],
+    "problem": "Teams needed a lightweight, self-hosted chat solution with real-time capabilities.",
+    "solution": "Implemented WebSocket connections via Socket.IO with Redis pub/sub for scalability.",
+    "result": "Supports 1000+ concurrent users with < 100ms message latency.",
+    "featured": true,
+    "date": "2025-07"
   },
   {
-    "name": "David Garcia",
-    "company": "Product Lead, LiveSync",
-    "image": "",
-    "review": "Alok integrated Socket.IO into our SaaS perfectly. Real-time notifications work flawlessly across thousands of users."
+    "id": 5,
+    "title": "Task Management API",
+    "category": "api",
+    "description": "A RESTful task management API with microservices architecture, JWT authentication, and role-based access control.",
+    "image": "assets/images/projects/panic.jpg",
+    "live": "https://taskapi-docs.vercel.app",
+    "github": "https://github.com/alok",
+    "tech": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Docker"
+    ],
+    "problem": "Startups needed a scalable, secure API for project management tools.",
+    "solution": "Designed microservices with Docker containerization, rate limiting, and comprehensive Swagger docs.",
+    "result": "API serves 10,000+ daily requests with 99.9% uptime.",
+    "featured": false,
+    "date": "2025-04"
   },
   {
-    "name": "Neha Kapoor",
-    "company": "Dev Lead, FinTechX",
-    "image": "",
-    "review": "Incredible attention to code quality. Alok refactored our messy legacy API into a clean microservices architecture."
-  },
-  {
-    "name": "Sanjay Mishra",
-    "company": "CTO, Buildify",
-    "image": "",
-    "review": "Alok's React components are reusable and well-documented. He's the kind of developer who makes the whole team better."
-  },
-  {
-    "name": "Aisha Thompson",
-    "company": "PM, ConnectHub",
-    "image": "",
-    "review": "Delivered a complex real-time chat feature in just 5 days. Alok's approach to Socket.IO architecture was elegant and scalable."
-  },
-  {
-    "name": "Marco Vitale",
-    "company": "Startup Founder",
-    "image": "",
-    "review": "Hired Alok for a 3-month contract, ended up keeping him for 8. He's efficient, proactive, and genuinely cares about the product."
-  },
-  {
-    "name": "Michael T.",
-    "company": "Photophorm Innovations",
-    "image": "",
-    "review": "Alok delivered exceptional work and helped bring our product concept to life. The MERN stack application was flawless — polished UI, fast API, and clean code."
-  },
-  {
-    "name": "Ian Ahmad",
-    "company": "Meteor Visuals",
-    "image": "",
-    "review": "Highly professional and detail-oriented. Alok built our REST API with proper authentication, rate limiting, and documentation. It handles 10k+ daily requests without issues."
+    "id": 7,
+    "title": "Social Media App",
+    "category": "web",
+    "description": "A full-stack social media platform with posts, likes, comments, follow system, and real-time notifications.",
+    "image": "assets/images/projects/panic.jpg",
+    "live": "https://social-app-demo.vercel.app",
+    "github": "https://github.com/alok",
+    "tech": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Socket.IO",
+      "Cloudinary"
+    ],
+    "problem": "Niche communities needed a private, ad-free social network.",
+    "solution": "Built a full MERN stack social platform with image uploads via Cloudinary and real-time Socket.IO notifications.",
+    "result": "Onboarded 300+ beta users with an average session time of 12 minutes.",
+    "featured": false,
+    "date": "2024-12"
   }
 ]
