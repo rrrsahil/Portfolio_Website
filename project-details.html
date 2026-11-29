@@ -3,37 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project Case Study — Alok Pandit</title>
+    <title>Project Case Study — Alok Pandit | MERN Stack Developer</title>
     <meta
       name="description"
-      content="In-depth case study of Alok Pandit's project. Problem, solution, tech stack, and results."
-    />
+      content="Explore detailed MERN Stack project case studies by Alok Pandit, including project objectives, challenges, solutions, technologies, and implementation details." />
+    <meta
+      name="keywords"
+      content="Alok Pandit, MERN Stack Developer, MongoDB, Express.js, React.js, Node.js, full-stack projects, REST API, project case studies" />
+    <meta name="author" content="Alok Pandit" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Project Case Study — Alok Pandit" />
+    <meta
+      property="og:description"
+      content="Detailed case studies of full-stack web applications, MERN Stack projects, REST APIs, and real-time applications." />
+    <meta property="og:type" content="website" />
 
     <link
       rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"
-    />
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet" />
     <link
       href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap"
-      rel="stylesheet"
-    />
+      rel="stylesheet" />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
+
   <body data-page="project-details">
     <!-- Loader -->
     <div id="loader">
       <div class="loader-logo">AP.</div>
       <div class="loader-bar"><div class="loader-fill"></div></div>
-      <div class="loader-text">Loading case study...</div>
+      <div class="loader-text">Loading project case study...</div>
     </div>
 
     <!-- Navbar -->
@@ -54,15 +62,21 @@
 
           <div class="nav-cta">
             <a
-              href="assets/resume/alok-pandit-resume.pdf"
+              href="assets/alok-pandit-resume.pdf"
               download
-              class="btn btn-primary nav-resume"
-            >
+              class="btn btn-primary nav-resume">
               <i class="fas fa-download"></i> Resume
             </a>
           </div>
 
-          <div class="hamburger" id="hamburger">
+          <div
+            class="hamburger"
+            id="hamburger"
+            role="button"
+            tabindex="0"
+            aria-label="Open navigation menu"
+            aria-controls="mobileNav"
+            aria-expanded="false">
             <span></span>
             <span></span>
             <span></span>
@@ -71,13 +85,13 @@
       </div>
     </nav>
 
-    <!-- Mobile Nav -->
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav-overlay" id="mobileOverlay"></div>
     <nav
       class="mobile-nav"
       id="mobileNav"
       aria-label="Mobile navigation"
-      aria-hidden="true"
-    >
+      aria-hidden="true">
       <button class="mobile-close" id="mobileClose" aria-label="Close menu">
         <i class="fas fa-times"></i>
       </button>
@@ -98,17 +112,18 @@
           <span>/</span>
           <a href="all-projects.html">Projects</a>
           <span>/</span>
-          <span id="breadcrumbTitle">Case Study</span>
+          <span id="breadcrumbTitle">Project Case Study</span>
         </div>
       </div>
     </div>
 
-    <!-- Project Detail Content (Injected by JS) -->
+    <!-- Project Details: Content is loaded dynamically from projects.json -->
     <section class="section" style="padding-top: 32px">
       <div class="container" id="projectDetailContent">
         <div
           style="text-align: center; padding: 80px 0; color: var(--text-muted)"
-        >
+          role="status"
+          aria-live="polite">
           <i
             class="fas fa-spinner fa-spin"
             style="
@@ -117,7 +132,7 @@
               margin-bottom: 16px;
               display: block;
             "
-          ></i>
+            aria-hidden="true"></i>
           Loading project details...
         </div>
       </div>
@@ -129,14 +144,15 @@
         <div
           class="section-header"
           style="text-align: left; margin-bottom: 40px"
-          data-aos="fade-up"
-        >
+          data-aos="fade-up">
           <div class="section-tag">// more work</div>
           <h2 class="section-title" style="text-align: left">
             Related Projects
           </h2>
         </div>
+
         <div class="projects-grid" id="relatedProjectsGrid"></div>
+
         <div style="text-align: center; margin-top: 40px">
           <a href="all-projects.html" class="btn btn-outline">
             <i class="fas fa-th-large"></i> View All Projects
@@ -150,9 +166,8 @@
       <div class="container">
         <div
           class="footer-bottom"
-          style="padding-top: 24px; border-top: 1px solid var(--border)"
-        >
-          <p>&copy; 2025 <span>Alok Pandit</span>. All rights reserved.</p>
+          style="padding-top: 24px; border-top: 1px solid var(--border)">
+          <p>&copy; 2026 <span>Alok Pandit</span>. All rights reserved.</p>
           <div class="footer-bottom-links">
             <a href="index.html">Home</a>
             <a href="all-projects.html">All Projects</a>
@@ -162,28 +177,66 @@
       </div>
     </footer>
 
-    <button id="backToTop" title="Back to top">
+    <button id="backToTop" title="Back to top" aria-label="Back to top">
       <i class="fas fa-arrow-up"></i>
     </button>
 
+    <!-- Scripts -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/projects.js"></script>
     <script src="assets/js/animations.js"></script>
+
+    <!-- Dynamic project title and breadcrumb -->
     <script>
-      // Update breadcrumb and page title dynamically
-      document.addEventListener("DOMContentLoaded", () => {
+      document.addEventListener("DOMContentLoaded", async () => {
         const params = new URLSearchParams(window.location.search);
-        const id = params.get("id");
-        if (id) {
-          fetch("assets/data/projects.json")
-            .then((r) => r.json())
-            .then((data) => {
-              const p = data.find((x) => x.id == id) || data[0];
-              document.title = `${p.title} — Alok Pandit`;
-              const crumb = document.getElementById("breadcrumbTitle");
-              if (crumb) crumb.textContent = p.title;
-            });
+        const projectId = params.get("id");
+        const breadcrumb = document.getElementById("breadcrumbTitle");
+        const detailContainer = document.getElementById("projectDetailContent");
+
+        if (!projectId) {
+          if (breadcrumb) breadcrumb.textContent = "Project Not Selected";
+          if (detailContainer) {
+            detailContainer.innerHTML = `
+              <div style="text-align:center; padding:60px 0;">
+                <h2 class="section-title">No Project Selected</h2>
+                <p class="section-sub">
+                  Please select a project from the projects page to view its case study.
+                </p>
+                <a href="all-projects.html" class="btn btn-primary">
+                  <i class="fas fa-arrow-left"></i> Browse Projects
+                </a>
+              </div>
+            `;
+          }
+          document.title = "Project Not Selected — Alok Pandit";
+          return;
+        }
+
+        try {
+          const response = await fetch("assets/data/projects.json");
+
+          if (!response.ok) {
+            throw new Error(`Projects data request failed: ${response.status}`);
+          }
+
+          const projects = await response.json();
+          const project = projects.find(
+            (item) => String(item.id) === String(projectId)
+          );
+
+          if (!project) {
+            if (breadcrumb) breadcrumb.textContent = "Project Not Found";
+            document.title = "Project Not Found — Alok Pandit";
+            return;
+          }
+
+          document.title = `${project.title} — Alok Pandit`;
+          if (breadcrumb) breadcrumb.textContent = project.title;
+        } catch (error) {
+          console.error("Unable to load project metadata:", error);
+          if (breadcrumb) breadcrumb.textContent = "Project Case Study";
         }
       });
     </script>
