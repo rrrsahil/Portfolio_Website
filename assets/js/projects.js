@@ -14,14 +14,14 @@ const isIndex = document.body.dataset.page === "index";
 // === Icon map for categories ===
 const categoryIcon = {
   web: "fa-globe",
-
+  blockchain: "fa-link",
   api: "fa-server",
   realtime: "fa-bolt",
 };
 
 const categoryLabel = {
   web: "Web App",
-
+  blockchain: "Blockchain",
   api: "API / Backend",
   realtime: "Real-Time",
 };
@@ -134,7 +134,7 @@ function buildProjectCard(project, index) {
 }
 
 function buildPlaceholderImg(category) {
-  const icons = { web: "fa-globe", api: "fa-server", realtime: "fa-bolt" };
+  const icons = { web: "fa-globe", blockchain: "fa-link", api: "fa-server" };
   return `<div class="project-img-placeholder">
     <i class="fas ${icons[category] || "fa-code"}"></i>
     <span>Project Preview</span>
