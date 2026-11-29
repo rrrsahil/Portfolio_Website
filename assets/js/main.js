@@ -155,10 +155,7 @@ function initTyping() {
 
   const words = [
     "MERN Stack Developer",
-    "Blockchain Engineer",
-    "Smart Contract Dev",
     "Full Stack Engineer",
-    "Web3 Builder",
     "Node.js Expert",
   ];
 
@@ -442,7 +439,7 @@ function getFallbackTestimonials() {
       company: "Apex Interactive",
       image: "assets/images/testimonials/client2.jpg",
       review:
-        "Great experience working with Alok. The smart contract implementation was clean, secure and gas-optimized.",
+        "Great experience working with Alok. the backend API implementation was clean, reliable, and well documented.",
     },
     {
       name: "Ian Ahmad",
@@ -467,10 +464,10 @@ function getFallbackTestimonials() {
     },
     {
       name: "James Wilson",
-      company: "DeFi Labs",
+      company: "Web Applications Team",
       image: "",
       review:
-        "Best blockchain developer I've worked with. He understood our DeFi requirements and delivered a robust, well-tested solution.",
+        "Alok delivered a reliable full-stack web application with a clean interface and well-structured backend.",
     },
   ];
 }
