@@ -28,7 +28,6 @@ This portfolio demonstrates my abilities in:
 • Frontend Development
 • Backend Development
 • Full Stack MERN Applications
-• Frontend Development
 • UI/UX Implementation
 • Clean Architecture Design
 
@@ -56,12 +55,11 @@ This portfolio demonstrates my abilities in:
 # 👨‍💻 Developer Information
 
 **Name:** Alok Pandit
-**Role:** MERN Stack Developer & MERN Stack Developer
+**Role:** MERN Stack Developer
 
 Specializations:
 
 • Full Stack Web Development
-• REST API Development
 • REST API Development
 • MongoDB Integration
 • Scalable Web Applications
@@ -133,7 +131,7 @@ The portfolio is built using a **modular and scalable structure**.
     │   │   ├── react.png
     │   │   ├── node.png
     │   │   ├── mongodb.png
-    │   │   └── MERN Stack.png
+    │   │   └── mern-stack.png
     │   │
     │   ├── projects/
     │   │   ├── project1.png
@@ -155,7 +153,7 @@ The portfolio is built using a **modular and scalable structure**.
 
 # 🎨 Design System
 
-The design system is Full Stackned in `style.css`.
+The design system is defined in `style.css`.
 
 CSS variables ensure **consistent styling across the project**.
 
