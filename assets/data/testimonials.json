@@ -1,90 +1,123 @@
 
 [
   {
-    "id": 1,
-    "title": "PixelVault – Image Hosting & CDN API",
-    "category": "web",
-    "description": "A full-stack image hosting platform built with the MERN stack that allows users to upload, compress, manage, and share images using permanent public URLs.",
-    "image": "assets/images/projects/pixel_vault.png",
-    "live": "https://pixel-vault-frontend-mpin.onrender.com",
-    "github": "https://github.com/rrrsahil/Pixel-Vault",
-    "tech": [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB Atlas",
-      "JWT",
-      "Sharp",
-      "Multer",
-      "Render"
-    ],
-    "problem": "Developers and content creators often need a simple way to host images and generate permanent URLs for websites, emails, and projects without relying on heavy external services.",
-    "solution": "Built a scalable MERN stack image hosting platform with JWT authentication, automatic image compression using Sharp, duplicate image detection via hashing, infinite scrolling gallery, and RESTful APIs.",
-    "result": "Reduced storage usage by up to 70% through automatic WebP compression while providing instant image URLs and a responsive gallery for managing uploaded images.",
-    "featured": true,
-    "date": "2026-03"
+    "name": "Rahul Sharma",
+    "company": "Panic Outfits",
+    "image": "",
+    "review": "Alok did an amazing job developing our online store. The website is smooth, responsive, and easy to navigate. He paid attention to every small detail and delivered exactly what we needed."
   },
   {
-    "id": 3,
-    "title": "Real-Time Chat App",
-    "category": "web",
-    "description": "A real-time messaging application with Socket.IO, featuring private rooms, notifications, and online presence indicators.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://chat-app-demo.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": [
-      "Socket.IO",
-      "Node.js",
-      "React",
-      "MongoDB",
-      "JWT"
-    ],
-    "problem": "Teams needed a lightweight, self-hosted chat solution with real-time capabilities.",
-    "solution": "Implemented WebSocket connections via Socket.IO with Redis pub/sub for scalability.",
-    "result": "Supports 1000+ concurrent users with < 100ms message latency.",
-    "featured": true,
-    "date": "2025-07"
+    "name": "Aarav Mehta",
+    "company": "Photophorm Innovations",
+    "image": "",
+    "review": "Working with Alok was a great experience. He transformed our initial idea into a fully functional web application. His technical knowledge and problem-solving skills really impressed us."
   },
   {
-    "id": 5,
-    "title": "Task Management API",
-    "category": "api",
-    "description": "A RESTful task management API with microservices architecture, JWT authentication, and role-based access control.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://taskapi-docs.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": [
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "JWT",
-      "Docker"
-    ],
-    "problem": "Startups needed a scalable, secure API for project management tools.",
-    "solution": "Designed microservices with Docker containerization, rate limiting, and comprehensive Swagger docs.",
-    "result": "API serves 10,000+ daily requests with 99.9% uptime.",
-    "featured": false,
-    "date": "2025-04"
+    "name": "Priya Patel",
+    "company": "TaskFlow Inc.",
+    "image": "",
+    "review": "The real-time features developed by Alok made a huge difference to our platform. Everything works smoothly, and the user experience is significantly better. Great technical execution!"
   },
   {
-    "id": 7,
-    "title": "Social Media App",
-    "category": "web",
-    "description": "A full-stack social media platform with posts, likes, comments, follow system, and real-time notifications.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://social-app-demo.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": [
-      "React",
-      "Node.js",
-      "MongoDB",
-      "Socket.IO",
-      "Cloudinary"
-    ],
-    "problem": "Niche communities needed a private, ad-free social network.",
-    "solution": "Built a full MERN stack social platform with image uploads via Cloudinary and real-time Socket.IO notifications.",
-    "result": "Onboarded 300+ beta users with an average session time of 12 minutes.",
-    "featured": false,
-    "date": "2024-12"
+    "name": "Rohan Verma",
+    "company": "Apex Interactive",
+    "image": "",
+    "review": "Alok understood our project requirements from the beginning. He built a well-structured REST API with clean code and proper documentation. Communication throughout the project was excellent."
+  },
+  {
+    "name": "Ibrahim Khan",
+    "company": "Meteor Visuals",
+    "image": "",
+    "review": "We really appreciated Alok's approach to backend development. He focused on writing maintainable code and creating a scalable architecture. His dedication and attention to detail stood out."
+  },
+  {
+    "name": "Aditya Singh",
+    "company": "StartupLaunch Co.",
+    "image": "",
+    "review": "Alok brought excellent technical expertise to our project. From planning the architecture to implementing the final features, he handled everything professionally. Would love to collaborate again!"
+  },
+  {
+    "name": "Sneha Joshi",
+    "company": "CloudNest Systems",
+    "image": "",
+    "review": "Our backend application became much more organized after Alok's contribution. His knowledge of Node.js and MongoDB helped us improve the overall application structure and maintainability."
+  },
+  {
+    "name": "Karan Desai",
+    "company": "GrowthLab Agency",
+    "image": "",
+    "review": "Alok created a beautiful React frontend for our project. The components were reusable, the layout was responsive, and the overall design matched our expectations perfectly."
+  },
+  {
+    "name": "Vikram Malhotra",
+    "company": "TechNova Solutions",
+    "image": "",
+    "review": "What impressed me most about Alok was his ability to understand complex requirements and break them into manageable solutions. He delivered a reliable application with excellent code quality."
+  },
+  {
+    "name": "Ananya Gupta",
+    "company": "PixelCraft Studio",
+    "image": "",
+    "review": "Alok has a great understanding of modern frontend technologies. He translated our design concepts into a polished interface while maintaining consistency across different screen sizes."
+  },
+  {
+    "name": "Siddharth Rao",
+    "company": "CodeBridge Technologies",
+    "image": "",
+    "review": "We needed someone who could handle both frontend and backend development. Alok delivered a complete solution using the MERN stack and maintained excellent communication throughout."
+  },
+  {
+    "name": "Neha Kapoor",
+    "company": "DigitalSphere Media",
+    "image": "",
+    "review": "Alok brought fresh ideas to our website project. His approach to responsive design, performance optimization, and user experience made the final product stand out."
+  },
+  {
+    "name": "Manish Tiwari",
+    "company": "NextGen Web Solutions",
+    "image": "",
+    "review": "The API integration work was handled very efficiently. Alok quickly identified technical issues, implemented the required solutions, and made the entire application more reliable."
+  },
+  {
+    "name": "Pooja Nair",
+    "company": "BrightPixel Technologies",
+    "image": "",
+    "review": "I appreciated how carefully Alok understood our design requirements. The final interface was clean, intuitive, and consistent. He also responded quickly to feedback and suggestions."
+  },
+  {
+    "name": "Harsh Vardhan",
+    "company": "InnovateX Labs",
+    "image": "",
+    "review": "Alok demonstrated strong knowledge of JavaScript and full-stack development. His ability to debug issues and suggest practical improvements made the development process much easier."
+  },
+  {
+    "name": "Divya Reddy",
+    "company": "WebSphere Digital",
+    "image": "",
+    "review": "The website Alok developed has a great balance of functionality and visual appeal. He made sure every section worked properly on mobile and desktop. Very satisfied with the collaboration."
+  },
+  {
+    "name": "Nikhil Chawla",
+    "company": "AppVertex Solutions",
+    "image": "",
+    "review": "Alok is detail-oriented and technically strong. He implemented our application features with a clear development approach and ensured the code remained organized and easy to maintain."
+  },
+  {
+    "name": "Meera Iyer",
+    "company": "BlueOrbit Technologies",
+    "image": "",
+    "review": "From the initial discussion to the final delivery, Alok maintained a professional approach. He understood our expectations, shared useful suggestions, and delivered a smooth web experience."
+  },
+  {
+    "name": "Varun Agarwal",
+    "company": "DevMatrix Solutions",
+    "image": "",
+    "review": "Alok helped us improve our application's frontend architecture. His use of reusable components and proper state management made the project easier to extend and maintain."
+  },
+  {
+    "name": "Ishita Banerjee",
+    "company": "FutureStack Technologies",
+    "image": "",
+    "review": "It was great working with Alok. He combines technical skills with creative thinking and consistently looks for better ways to solve problems. His commitment to delivering quality work is commendable."
   }
 ]
