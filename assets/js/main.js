@@ -57,23 +57,20 @@ function initNavbar() {
   const overlay = document.getElementById("mobileOverlay");
 
   if (!navbar) return;
+  if (!hamburger || !mobileNav) return; // safety guard
 
   // Collect all mobile nav links
-  const mobileLinks = mobileNav
-    ? mobileNav.querySelectorAll("a")
-    : document.querySelectorAll(".mobile-nav a");
+  const mobileLinks = mobileNav.querySelectorAll("a");
 
   window.addEventListener("scroll", () => {
     navbar.classList.toggle("scrolled", window.scrollY > 60);
     updateActiveNav();
   });
 
-  if (hamburger && mobileNav) {
-    hamburger.addEventListener("click", (e) => {
-      e.stopPropagation();
-      toggleMobileNav();
-    });
-  }
+  hamburger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    toggleMobileNav();
+  });
 
   if (mobileClose) {
     mobileClose.addEventListener("click", closeMobileNav);
@@ -98,12 +95,9 @@ function initNavbar() {
   function openMobileNav() {
     mobileNav.classList.add("open");
     hamburger.classList.add("active");
-
     hamburger.setAttribute("aria-expanded", "true");
     mobileNav.setAttribute("aria-hidden", "false");
-
     if (overlay) overlay.classList.add("show");
-
     const scrollbarWidth =
       window.innerWidth - document.documentElement.clientWidth;
     document.body.style.paddingRight = `${scrollbarWidth}px`;
@@ -113,13 +107,10 @@ function initNavbar() {
 
   function closeMobileNav() {
     mobileNav.classList.remove("open");
-    hamburger?.classList.remove("active");
-
-    hamburger?.setAttribute("aria-expanded", "false");
-    mobileNav?.setAttribute("aria-hidden", "true");
-
+    hamburger.classList.remove("active");
+    hamburger.setAttribute("aria-expanded", "false");
+    mobileNav.setAttribute("aria-hidden", "true");
     if (overlay) overlay.classList.remove("show");
-
     document.body.style.overflow = "";
     document.body.style.paddingRight = "";
     if (navbar) navbar.style.paddingRight = "";
@@ -155,11 +146,11 @@ function initTyping() {
 
   const words = [
     "MERN Stack Developer",
-    "Blockchain Engineer",
-    "Smart Contract Dev",
     "Full Stack Engineer",
-    "Web3 Builder",
-    "Node.js Expert",
+    "React.js Developer",
+    "Node.js Developer",
+    "REST API Builder",
+    "MongoDB Expert",
   ];
 
   let wordIndex = 0;
@@ -357,7 +348,7 @@ function renderTestimonialRows(wrapper, data) {
 
   // Decide how many items per row (min 5 for visual density)
   // Cycle through the data array as many times as needed
-  const rowCount = 3;
+  const rowCount = 2;
   const minCards = 6; // minimum cards to fill one row before duplication
 
   for (let row = 0; row < rowCount; row++) {
@@ -431,46 +422,60 @@ function createTestimonialCard(item) {
 function getFallbackTestimonials() {
   return [
     {
-      name: "Michael T.",
-      company: "Photophorm Innovations",
-      image: "assets/images/testimonials/client1.jpg",
-      review:
-        "Alok delivered exceptional work and helped bring our product concept to life. The MERN stack app was flawless.",
-    },
-    {
-      name: "David R.",
-      company: "Apex Interactive",
-      image: "assets/images/testimonials/client2.jpg",
-      review:
-        "Great experience working with Alok. The smart contract implementation was clean, secure and gas-optimized.",
-    },
-    {
-      name: "Ian Ahmad",
-      company: "Meteor Visuals",
-      image: "assets/images/testimonials/client3.jpg",
-      review:
-        "Highly professional and detail-oriented. Our REST API now handles 10k+ requests daily without breaking a sweat.",
-    },
-    {
       name: "Rahul Kumar",
       company: "Panic Outfits",
-      image: "assets/images/testimonials/client4.jpg",
+      image: "",
       review:
-        "Alok built our entire e-commerce platform in record time. Performance, code quality, and communication — all top-notch.",
+        "Alok built our entire e-commerce platform from scratch in record time. The code quality, performance, and his communication were all top-notch. Highly recommend!",
+    },
+    {
+      name: "Michael T.",
+      company: "Photophorm Innovations",
+      image: "",
+      review:
+        "Alok delivered exceptional work and helped bring our product concept to life. The MERN stack app he built was rock-solid and production-ready on day one.",
     },
     {
       name: "Priya Mehta",
       company: "TaskFlow Inc.",
       image: "",
       review:
-        "The Socket.IO integration Alok implemented works flawlessly for thousands of concurrent users. Highly recommend!",
+        "The Socket.IO real-time integration Alok implemented works flawlessly even under heavy load. Our users love the instant updates — absolutely brilliant work!",
+    },
+    {
+      name: "David R.",
+      company: "Apex Interactive",
+      image: "",
+      review:
+        "Great experience working with Alok. He understood our requirements immediately and delivered a clean, well-documented REST API ahead of schedule.",
+    },
+    {
+      name: "Ian Ahmad",
+      company: "Meteor Visuals",
+      image: "",
+      review:
+        "Highly professional and detail-oriented. Our API now handles 10k+ requests daily without breaking a sweat. The architecture Alok designed is truly scalable.",
     },
     {
       name: "James Wilson",
-      company: "DeFi Labs",
+      company: "StartupLaunch Co.",
       image: "",
       review:
-        "Best blockchain developer I've worked with. He understood our DeFi requirements and delivered a robust, well-tested solution.",
+        "Best developer I have worked with. He understood our complex requirements and delivered a robust, well-tested full-stack solution. Will definitely hire again.",
+    },
+    {
+      name: "Sneha Joshi",
+      company: "CloudNest Systems",
+      image: "",
+      review:
+        "Alok redesigned our entire backend in Node.js and MongoDB. Performance improved incredibly — page loads dropped from 4s to under 800ms.",
+    },
+    {
+      name: "Arjun Singh",
+      company: "GrowthLab Agency",
+      image: "",
+      review:
+        "We hired Alok for a React frontend project and were blown away. Clean components, proper state management, and pixel-perfect UI. Exactly what we needed.",
     },
   ];
 }
@@ -489,3 +494,12 @@ function initSmoothScroll() {
     });
   });
 }
+
+//current year in footer
+document.addEventListener("DOMContentLoaded", () => {
+  const yearElement = document.getElementById("currentYear");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+});
