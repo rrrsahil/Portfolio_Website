@@ -3,21 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>All Projects — Alok Pandit</title>
+    <title>All Projects — Alok Pandit | MERN Stack Developer</title>
     <meta
       name="description"
-      content="Browse all MERN Stack and full-stack web development projects by Alok Pandit."
+      content="Explore Alok Pandit's MERN Stack projects, including full-stack web applications, REST APIs, and real-time applications built with MongoDB, Express.js, React.js, and Node.js."
     />
     <meta
       name="keywords"
-      content="MERN Stack projects, React applications, Node.js, Express.js, MongoDB, REST APIs"
+      content="MERN Stack projects, MongoDB, Express.js, React.js, Node.js, JavaScript, REST API, full-stack web development, real-time applications"
     />
 
-    <!-- OG -->
+    <!-- Open Graph -->
     <meta property="og:title" content="All Projects — Alok Pandit" />
     <meta
       property="og:description"
-      content="Explore Alok Pandit's MERN Stack applications, frontend projects, and backend APIs."
+      content="Explore Alok Pandit's full-stack web development portfolio, featuring MERN applications, REST APIs, and real-time projects."
     />
     <meta property="og:type" content="website" />
 
@@ -40,6 +40,7 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
+
   <body data-page="all-projects">
     <!-- Loader -->
     <div id="loader">
@@ -48,7 +49,7 @@
       <div class="loader-text">Loading projects...</div>
     </div>
 
-    <!-- ====== NAVBAR ====== -->
+    <!-- Navbar -->
     <nav id="navbar">
       <div class="container">
         <div class="nav-inner">
@@ -74,7 +75,7 @@
             </a>
           </div>
 
-          <div class="hamburger" id="hamburger">
+          <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
             <span></span>
             <span></span>
             <span></span>
@@ -85,7 +86,7 @@
 
     <div class="mobile-nav-overlay" id="mobileOverlay"></div>
 
-    <!-- Mobile Nav -->
+    <!-- Mobile Navigation -->
     <nav
       class="mobile-nav"
       id="mobileNav"
@@ -111,7 +112,8 @@
           <div class="section-tag">// portfolio</div>
           <h1 class="section-title">All Projects</h1>
           <p class="section-sub">
-            A showcase of my MERN Stack applications, React interfaces, and Node.js backend projects.
+            Explore my work in MERN Stack development, full-stack web
+            applications, REST APIs, and real-time systems.
           </p>
           <div class="breadcrumb">
             <a href="index.html"><i class="fas fa-home"></i> Home</a>
@@ -125,7 +127,7 @@
     <!-- Projects Section -->
     <section class="section" style="padding-top: 40px">
       <div class="container">
-        <!-- Stats Row -->
+        <!-- Project Statistics -->
         <div
           style="
             display: flex;
@@ -147,40 +149,11 @@
             "
           >
             <div class="stat-num" style="font-size: 1.6rem">
-              <span data-count="4">0</span>+
+              <span data-count="4">0</span>
             </div>
             <div class="stat-label">Total Projects</div>
           </div>
-          <div
-            class="fact-card"
-            style="
-              min-width: 140px;
-              justify-content: center;
-              text-align: center;
-              flex-direction: column;
-              gap: 4px;
-            "
-          >
-            <div class="stat-num" style="font-size: 1.6rem">
-              <span data-count="3">0</span>
-            </div>
-            <div class="stat-label">MERN Apps</div>
-          </div>
-          <div
-            class="fact-card"
-            style="
-              min-width: 140px;
-              justify-content: center;
-              text-align: center;
-              flex-direction: column;
-              gap: 4px;
-            "
-          >
-            <div class="stat-num" style="font-size: 1.6rem">
-              <span data-count="1">0</span>
-            </div>
-            <div class="stat-label">Backend APIs</div>
-          </div>
+
           <div
             class="fact-card"
             style="
@@ -194,13 +167,45 @@
             <div class="stat-num" style="font-size: 1.6rem">
               <span data-count="4">0</span>
             </div>
-            <div class="stat-label">Projects Featured</div>
+            <div class="stat-label">Web Applications</div>
+          </div>
+
+          <div
+            class="fact-card"
+            style="
+              min-width: 140px;
+              justify-content: center;
+              text-align: center;
+              flex-direction: column;
+              gap: 4px;
+            "
+          >
+            <div class="stat-num" style="font-size: 1.6rem">
+              <span data-count="2">0</span>
+            </div>
+            <div class="stat-label">API Projects</div>
+          </div>
+
+          <div
+            class="fact-card"
+            style="
+              min-width: 140px;
+              justify-content: center;
+              text-align: center;
+              flex-direction: column;
+              gap: 4px;
+            "
+          >
+            <div class="stat-num" style="font-size: 1.6rem">
+              <span data-count="4">0</span>
+            </div>
+            <div class="stat-label">MERN Stack Projects</div>
           </div>
         </div>
 
-        <!-- Filter Bar -->
+        <!-- Project Filters -->
         <div class="filter-bar" id="filterBar" data-aos="fade-up">
-          <!-- Dynamically populated by projects.js -->
+          <!-- Filter buttons are dynamically generated by projects.js -->
         </div>
 
         <!-- Projects Grid -->
@@ -231,7 +236,7 @@
       </div>
     </section>
 
-    <!-- CTA Section -->
+    <!-- Call to Action -->
     <section
       class="section"
       style="
@@ -258,15 +263,16 @@
               flex-wrap: wrap;
             "
           >
-            <a href="index.html#contact" class="btn btn-primary"
-              ><i class="fas fa-paper-plane"></i> Get In Touch</a
-            >
+            <a href="index.html#contact" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Get In Touch
+            </a>
             <a
               href="assets/resume/alok-pandit-resume.pdf"
               download
               class="btn btn-outline"
-              ><i class="fas fa-download"></i> Download Resume</a
             >
+              <i class="fas fa-download"></i> Download Resume
+            </a>
           </div>
         </div>
       </div>
@@ -278,12 +284,11 @@
         <div
           class="footer-bottom"
           style="
-            padding-top: 0;
             border-top: 1px solid var(--border);
             padding-top: 24px;
           "
         >
-          <p>&copy; 2025 <span>Alok Pandit</span>. All rights reserved.</p>
+          <p>&copy; 2026 <span>Alok Pandit</span>. All rights reserved.</p>
           <div class="footer-bottom-links">
             <a href="index.html">Home</a>
             <a href="index.html#contact">Contact</a>
@@ -292,10 +297,11 @@
       </div>
     </footer>
 
-    <button id="backToTop" title="Back to top">
+    <button id="backToTop" title="Back to top" aria-label="Back to top">
       <i class="fas fa-arrow-up"></i>
     </button>
 
+    <!-- Scripts -->
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/projects.js"></script>
