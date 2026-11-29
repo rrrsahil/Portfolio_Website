@@ -1,6 +1,6 @@
 # Alok Pandit — Developer Portfolio
 
-> MERN Stack Developer · Blockchain Developer · Full Stack Engineer
+> MERN Stack Developer · Full Stack Engineer
 > Built with Vanilla HTML, CSS and JavaScript — No Frameworks
 
 🌐 **Live Portfolio:**
@@ -10,7 +10,7 @@ https://portfoolio-web.netlify.app/
 
 # 🚀 About This Portfolio
 
-This is my **personal developer portfolio website** built to showcase my skills, projects, and experience as a **MERN Stack Developer and Blockchain Developer**.
+This is my **personal developer portfolio website** built to showcase my skills, projects, and experience as a **MERN Stack Developer**.
 
 The goal of this project is to create a **modern, fast, responsive, and professional developer portfolio** without using heavy frameworks.
 
@@ -28,7 +28,7 @@ This portfolio demonstrates my abilities in:
 • Frontend Development
 • Backend Development
 • Full Stack MERN Applications
-• Blockchain Development
+• Frontend Development
 • UI/UX Implementation
 • Clean Architecture Design
 
@@ -56,14 +56,14 @@ This portfolio demonstrates my abilities in:
 # 👨‍💻 Developer Information
 
 **Name:** Alok Pandit
-**Role:** MERN Stack Developer & Blockchain Developer
+**Role:** MERN Stack Developer & MERN Stack Developer
 
 Specializations:
 
 • Full Stack Web Development
 • REST API Development
-• Blockchain Smart Contracts
-• Web3 Integration
+• REST API Development
+• MongoDB Integration
 • Scalable Web Applications
 • Real-time Web Applications
 
@@ -83,12 +83,12 @@ Tech Expertise:
 • Express.js
 • MongoDB
 
-**Blockchain**
+**MERN Stack**
 
-• Solidity
-• Smart Contracts
-• Ethereum
-• Web3.js
+• JavaScript
+• REST APIs
+• MongoDB
+• Express.js
 
 **Tools**
 
@@ -133,7 +133,7 @@ The portfolio is built using a **modular and scalable structure**.
     │   │   ├── react.png
     │   │   ├── node.png
     │   │   ├── mongodb.png
-    │   │   └── blockchain.png
+    │   │   └── MERN Stack.png
     │   │
     │   ├── projects/
     │   │   ├── project1.png
@@ -155,7 +155,7 @@ The portfolio is built using a **modular and scalable structure**.
 
 # 🎨 Design System
 
-The design system is defined in `style.css`.
+The design system is Full Stackned in `style.css`.
 
 CSS variables ensure **consistent styling across the project**.
 
@@ -443,7 +443,7 @@ Attribution is appreciated but not required.
 **Alok Pandit**
 
 MERN Stack Developer
-Blockchain Developer
+MERN Stack Developer
 
 GitHub:
 https://github.com/alokpanditt
