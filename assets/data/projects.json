@@ -1,33 +1,27 @@
 [
   {
-  "id": 1,
-  "title": "PixelVault – Image Hosting & CDN API",
-  "category": "web",
-  "description": "A full-stack image hosting platform built with the MERN stack that allows users to upload, compress, manage, and share images using permanent public URLs.",
-  "image": "assets/images/projects/pixel_vault.png",
-  "live": "https://pixel-vault-frontend-mpin.onrender.com",
-  "github": "https://github.com/rrrsahil/Pixel-Vault",
-  "tech": ["React", "Node.js", "Express", "MongoDB Atlas", "JWT", "Sharp", "Multer", "Render"],
-  "problem": "Developers and content creators often need a simple way to host images and generate permanent URLs for websites, emails, and projects without relying on heavy external services.",
-  "solution": "Built a scalable MERN stack image hosting platform with JWT authentication, automatic image compression using Sharp, duplicate image detection via hashing, infinite scrolling gallery, and RESTful APIs.",
-  "result": "Reduced storage usage by up to 70% through automatic WebP compression while providing instant image URLs and a responsive gallery for managing uploaded images.",
-  "featured": true,
-  "date": "2026-03"
-  },
-  {
-    "id": 2,
-    "title": "Blockchain Voting DApp",
-    "category": "blockchain",
-    "description": "A decentralized voting application using Ethereum smart contracts, ensuring tamper-proof and transparent elections.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://voting-dapp.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": ["Solidity", "Web3.js", "React", "Ethereum", "MetaMask"],
-    "problem": "Traditional voting systems are prone to fraud and lack transparency.",
-    "solution": "Deployed smart contracts on Ethereum testnet with MetaMask wallet integration and real-time vote tallying.",
-    "result": "Demo conducted with 500+ test participants, achieving 100% vote auditability.",
+    "id": 1,
+    "title": "PixelVault – Image Hosting & CDN API",
+    "category": "web",
+    "description": "A full-stack image hosting platform built with the MERN stack that allows users to upload, compress, manage, and share images using permanent public URLs.",
+    "image": "assets/images/projects/pixel_vault.png",
+    "live": "https://pixel-vault-frontend-mpin.onrender.com",
+    "github": "https://github.com/rrrsahil/Pixel-Vault",
+    "tech": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB Atlas",
+      "JWT",
+      "Sharp",
+      "Multer",
+      "Render"
+    ],
+    "problem": "Developers and content creators often need a simple way to host images and generate permanent URLs for websites, emails, and projects without relying on heavy external services.",
+    "solution": "Built a scalable MERN stack image hosting platform with JWT authentication, automatic image compression using Sharp, duplicate image detection via hashing, infinite scrolling gallery, and RESTful APIs.",
+    "result": "Reduced storage usage by up to 70% through automatic WebP compression while providing instant image URLs and a responsive gallery for managing uploaded images.",
     "featured": true,
-    "date": "2025-09"
+    "date": "2026-03"
   },
   {
     "id": 3,
@@ -37,27 +31,18 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://chat-app-demo.vercel.app",
     "github": "https://github.com/alok",
-    "tech": ["Socket.IO", "Node.js", "React", "MongoDB", "JWT"],
+    "tech": [
+      "Socket.IO",
+      "Node.js",
+      "React",
+      "MongoDB",
+      "JWT"
+    ],
     "problem": "Teams needed a lightweight, self-hosted chat solution with real-time capabilities.",
     "solution": "Implemented WebSocket connections via Socket.IO with Redis pub/sub for scalability.",
     "result": "Supports 1000+ concurrent users with < 100ms message latency.",
     "featured": true,
     "date": "2025-07"
-  },
-  {
-    "id": 4,
-    "title": "NFT Marketplace",
-    "category": "blockchain",
-    "description": "A full-featured NFT marketplace with minting, buying, selling, and auction capabilities on Ethereum.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://nft-market-demo.com",
-    "github": "https://github.com/alok",
-    "tech": ["Solidity", "React", "IPFS", "Web3.js", "OpenZeppelin"],
-    "problem": "Artists needed a low-barrier platform to mint and sell NFTs.",
-    "solution": "Built ERC-721 smart contracts with IPFS storage and OpenZeppelin security standards.",
-    "result": "Successfully minted 200+ NFTs in beta phase with zero security incidents.",
-    "featured": true,
-    "date": "2025-06"
   },
   {
     "id": 5,
@@ -67,27 +52,18 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://taskapi-docs.vercel.app",
     "github": "https://github.com/alok",
-    "tech": ["Node.js", "Express", "MongoDB", "JWT", "Docker"],
+    "tech": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT",
+      "Docker"
+    ],
     "problem": "Startups needed a scalable, secure API for project management tools.",
     "solution": "Designed microservices with Docker containerization, rate limiting, and comprehensive Swagger docs.",
     "result": "API serves 10,000+ daily requests with 99.9% uptime.",
     "featured": false,
     "date": "2025-04"
-  },
-  {
-    "id": 6,
-    "title": "DeFi Dashboard",
-    "category": "blockchain",
-    "description": "A decentralized finance dashboard aggregating wallet balances, token swaps, and yield farming data.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://defi-dash-demo.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": ["React", "Web3.js", "Ethers.js", "Chart.js", "Tailwind"],
-    "problem": "DeFi users needed a unified dashboard to track multiple protocol positions.",
-    "solution": "Integrated Web3.js with multiple DeFi protocol ABIs and real-time price feeds from CoinGecko API.",
-    "result": "Dashboard tracks $50k+ in test portfolio with sub-second data refresh.",
-    "featured": false,
-    "date": "2025-02"
   },
   {
     "id": 7,
@@ -97,26 +73,17 @@
     "image": "assets/images/projects/panic.jpg",
     "live": "https://social-app-demo.vercel.app",
     "github": "https://github.com/alok",
-    "tech": ["React", "Node.js", "MongoDB", "Socket.IO", "Cloudinary"],
+    "tech": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Socket.IO",
+      "Cloudinary"
+    ],
     "problem": "Niche communities needed a private, ad-free social network.",
     "solution": "Built a full MERN stack social platform with image uploads via Cloudinary and real-time Socket.IO notifications.",
     "result": "Onboarded 300+ beta users with an average session time of 12 minutes.",
     "featured": false,
     "date": "2024-12"
-  },
-  {
-    "id": 8,
-    "title": "Smart Contract Audit Tool",
-    "category": "blockchain",
-    "description": "A static analysis tool for Solidity smart contracts that detects common vulnerabilities like reentrancy and overflow.",
-    "image": "assets/images/projects/panic.jpg",
-    "live": "https://sc-audit.vercel.app",
-    "github": "https://github.com/alok",
-    "tech": ["Python", "Solidity", "React", "Node.js", "Web3.js"],
-    "problem": "Developers needed an automated way to detect smart contract vulnerabilities before deployment.",
-    "solution": "Built a parser for Solidity AST with pattern matching for OWASP top 10 smart contract vulnerabilities.",
-    "result": "Detected vulnerabilities in 15 out of 20 sample contracts in a security audit test.",
-    "featured": false,
-    "date": "2024-10"
   }
 ]
