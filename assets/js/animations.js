@@ -103,7 +103,7 @@ function initGitHubGraph() {
       <div style="text-align:center;padding:32px;color:var(--text-muted);">
         <i class="fab fa-github" style="font-size:3rem;color:var(--primary);margin-bottom:12px;display:block;"></i>
         <p>Connect your GitHub to show contributions</p>
-        <a href="https://github.com/alokpanditt" target="_blank" class="btn btn-outline" style="margin-top:16px;display:inline-flex;">
+        <a href="https://github.com/rrrsahil" target="_blank" class="btn btn-outline" style="margin-top:16px;display:inline-flex;">
           <i class="fab fa-github"></i> View GitHub Profile
         </a>
       </div>`;
